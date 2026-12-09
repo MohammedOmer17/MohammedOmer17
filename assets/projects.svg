@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1000 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Featured projects — Stockify, NearBuy and Crystal Gadget">
+<svg viewBox="0 0 1000 510" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Featured projects — NearBuy, Stockify, GDGC On-Campus Website and Crystal Gadget">
   <style>
     :root { --ink:#000000; --paper:#FFFFFF; }
     @media (prefers-color-scheme:dark) { :root { --ink:#FFFFFF; --paper:#000000; --ghost:#FFFFFF; } }
@@ -9,26 +9,33 @@
     .copy { fill:var(--ink); font-size:12px; }
     .meta { fill:var(--ink); font-size:11px; letter-spacing:.4px; }
     @keyframes reveal { from { opacity:0; } to { opacity:1; } }
-    .r1{animation-delay:.05s}.r2{animation-delay:.15s}.r3{animation-delay:.25s}
+    .r1{animation-delay:.05s}.r2{animation-delay:.15s}.r3{animation-delay:.25s}.r4{animation-delay:.35s}
     @media (prefers-reduced-motion:reduce) { .row { animation:none; opacity:1; } }
   </style>
   <g class="mono">
     <g class="row r1" transform="translate(0 20)">
-      <text class="title" x="48" y="24">01 / STOCKIFY — FEATURED MERN PROJECT</text>
-      <text class="copy" x="48" y="49">Full-stack inventory management for small Kirana stores.</text>
-      <text class="copy" x="48" y="68">Product and stock tracking, billing, daily sales, authentication, transactions and REST API integrations.</text>
-      <text class="meta" x="48" y="87">REACT.JS · NODE.JS · EXPRESS.JS · MONGODB · MONGOOSE</text>
-      <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
-    </g>
-    <g class="row r2" transform="translate(0 140)">
-      <text class="title" x="48" y="24">02 / NEARBUY — FEATURED FULL-STACK PLATFORM</text>
+      <text class="title" x="48" y="24">01 / NEARBUY — FEATURED FULL-STACK PLATFORM</text>
       <text class="copy" x="48" y="49">Hyperlocal e-commerce connecting nearby customers with local shop owners and Kirana stores.</text>
       <text class="copy" x="48" y="68">Supports product discovery, customer orders, pickup and delivery, shop inventory, incoming orders and delivery captains.</text>
       <text class="meta" x="48" y="87">HYPERLOCAL COMMERCE · FULL-STACK · REAL-WORLD BUSINESS APPLICATION</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
+    <g class="row r2" transform="translate(0 140)">
+      <text class="title" x="48" y="24">02 / STOCKIFY — FEATURED MERN PROJECT</text>
+      <text class="copy" x="48" y="49">Full-stack inventory management for small Kirana stores.</text>
+      <text class="copy" x="48" y="68">Product and stock tracking, billing, daily sales, authentication, transactions and REST API integrations.</text>
+      <text class="meta" x="48" y="87">REACT.JS · NODE.JS · EXPRESS.JS · MONGODB · MONGOOSE</text>
+      <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
+    </g>
     <g class="row r3" transform="translate(0 260)">
-      <text class="title" x="48" y="24">03 / CRYSTAL GADGET — FEATURED CLIENT WEBSITE</text>
+      <text class="title" x="48" y="24">03 / GDGC ON-CAMPUS WEBSITE</text>
+      <text class="copy" x="48" y="49">Website project for GDGC on campus.</text>
+      <text class="copy" x="48" y="68">Created to represent GDGC’s on-campus web presence.</text>
+      <text class="meta" x="48" y="87">GDGC · ON-CAMPUS WEBSITE</text>
+      <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
+    </g>
+    <g class="row r4" transform="translate(0 380)">
+      <text class="title" x="48" y="24">04 / CRYSTAL GADGET — FEATURED CLIENT WEBSITE</text>
       <text class="copy" x="48" y="49">Multi-page e-commerce website for Crystal Gadgets – Simply Accessories.</text>
       <text class="copy" x="48" y="68">Category pages, product filtering, lightbox galleries, responsive browsing and interactive animations.</text>
       <text class="meta" x="48" y="87">HTML · CSS · JAVASCRIPT</text>
